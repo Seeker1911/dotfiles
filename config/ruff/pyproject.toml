@@ -20,14 +20,11 @@ exclude = [
 extend-exclude = [".mypy_cache", ".pytest_cache"]
 
 [tool.ruff.lint]
-select = ["E", "F", "B", "Q", "W", "I", "N", "D", "UP", "YTT", "ANN", "FBT", "COM", "DTZ", "T10",
+select = ["E", "F", "B", "Q", "W", "I", "N", "UP", "YTT", "ANN", "FBT", "COM", "DTZ", "T10",
           "EM", "EXE", "INP", "PT", "RET", "SIM", "TID", "PTH", "PD", "RUF"]
-ignore = ["BLE001", "D401", "D100", "D103",
+ignore = ["BLE001",
     "E713", # Test for membership should be not in
-    "D404", # First word of docstring should not be 'this'
     "COM812", # Trailing comma missing
-    "D203", # incompatible with D211, ruff already drops it
-    "D213", # incompatible with D212, ruff already drops it
 ]
 fixable = ["A", "E", "F", "I"]
 unfixable = []

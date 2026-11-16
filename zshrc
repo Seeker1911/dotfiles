@@ -3,7 +3,6 @@
 
 # Path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
-bindkey -v
 
 # Set name of the theme to load --- if set to "random", it will
 # load a random theme each time Oh My Zsh is loaded, in which case,
@@ -74,7 +73,10 @@ ZSH_THEME="mp"
 # Example format: plugins=(rails git textmate ruby lighthouse)
 # Add wisely, as too many plugins slow down shell startup.
 # plugins=(git aws alias-finder 1password brew docker dotenv macos man mosh node pyenv python tailscale fzf gh gitignore keychain npm nvm pip per-directory-history ssh stripe vi-mode vim-interaction yarn web-search)
-plugins=(git aws alias-finder 1password brew docker macos man mosh node pyenv python tailscale fzf gh gitignore keychain npm nvm pip ssh stripe vi-mode vim-interaction yarn web-search)
+plugins=(git aws alias-finder aliases 1password brew docker mosh node pyenv tailscale gh gitignore npm nvm pip ssh vi-mode yarn web-search)
+
+zstyle ':omz:plugins:alias-finder' autoload yes
+zstyle ':omz:plugins:alias-finder' cheaper yes
 
 source $ZSH/oh-my-zsh.sh
 unsetopt hist_ignore_space
@@ -132,12 +134,6 @@ if command -v direnv >/dev/null; then
 	eval "$(direnv hook zsh)"
 fi
 
-
-export NVM_DIR="$HOME/.nvm"
-[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-nvm use default
-
-[ -f ~/.fzf.zsh ] && . ~/.fzf.zsh
 eval "$(fzf --zsh)"
 
 [ -f ~/.secrets.sh ] && source ~/.secrets.sh
@@ -152,5 +148,6 @@ _dedoc_pick() {
              --preview-window=right:60%:wrap)
     [[ -n "$pick" ]] && dedoc open "$docset" "$pick" | less -R
   }
+  omzp() { ls $ZSH/plugins | fzf --preview "glow -s dark $ZSH/plugins/{}/README.md" --preview-window=right:70% }
   js() { _dedoc_pick javascript "$@" }
   ts() { _dedoc_pick typescript "$@" }

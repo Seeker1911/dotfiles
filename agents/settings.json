@@ -5,7 +5,7 @@
     "pr": ""
   },
   "includeCoAuthoredBy": false,
-  "model": "fable",
+  "model": "opus",
   "hooks": {
     "SessionStart": [
       {

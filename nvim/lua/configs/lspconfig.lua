@@ -63,7 +63,16 @@ M.defaults = function()
 	vim.lsp.config("lua_ls", {
 		cmd = { "lua-language-server" },
 		filetypes = { "lua" },
-		root_markers = { ".luarc.json", ".luarc.jsonc", ".luacheckrc", ".stylua.toml", "stylua.toml", "selene.toml", "selene.yml", ".git" },
+		root_markers = {
+			".luarc.json",
+			".luarc.jsonc",
+			".luacheckrc",
+			".stylua.toml",
+			"stylua.toml",
+			"selene.toml",
+			"selene.yml",
+			".git",
+		},
 		on_attach = M.on_attach,
 		capabilities = M.capabilities,
 		on_init = M.on_init,
@@ -76,7 +85,6 @@ M.defaults = function()
 					library = {
 						vim.fn.expand("$VIMRUNTIME/lua"),
 						vim.fn.expand("$VIMRUNTIME/lua/vim/lsp"),
-						vim.fn.stdpath("data") .. "/lazy/ui/nvchad_types",
 						vim.fn.stdpath("data") .. "/lazy/lazy.nvim/lua/lazy",
 						"${3rd}/luv/library",
 					},
@@ -100,7 +108,14 @@ M.defaults = function()
 	-- Configure TypeScript LSP
 	vim.lsp.config("ts_ls", {
 		cmd = { "typescript-language-server", "--stdio" },
-		filetypes = { "javascript", "javascriptreact", "javascript.jsx", "typescript", "typescriptreact", "typescript.tsx" },
+		filetypes = {
+			"javascript",
+			"javascriptreact",
+			"javascript.jsx",
+			"typescript",
+			"typescriptreact",
+			"typescript.tsx",
+		},
 		root_markers = { "package.json", "tsconfig.json", "jsconfig.json", ".git" },
 		on_attach = M.on_attach,
 		on_init = M.on_init,
@@ -148,8 +163,26 @@ M.defaults = function()
 	-- Configure ESLint
 	vim.lsp.config("eslint", {
 		cmd = { "vscode-eslint-language-server", "--stdio" },
-		filetypes = { "javascript", "javascriptreact", "javascript.jsx", "typescript", "typescriptreact", "typescript.tsx", "vue", "svelte" },
-		root_markers = { ".eslintrc", ".eslintrc.js", ".eslintrc.cjs", ".eslintrc.yaml", ".eslintrc.yml", ".eslintrc.json", "package.json", ".git" },
+		filetypes = {
+			"javascript",
+			"javascriptreact",
+			"javascript.jsx",
+			"typescript",
+			"typescriptreact",
+			"typescript.tsx",
+			"vue",
+			"svelte",
+		},
+		root_markers = {
+			".eslintrc",
+			".eslintrc.js",
+			".eslintrc.cjs",
+			".eslintrc.yaml",
+			".eslintrc.yml",
+			".eslintrc.json",
+			"package.json",
+			".git",
+		},
 		on_attach = M.on_attach,
 		capabilities = M.capabilities,
 		on_init = M.on_init,
@@ -261,7 +294,19 @@ M.defaults = function()
 
 	-- Enable the LSP servers for relevant filetypes
 	vim.api.nvim_create_autocmd("FileType", {
-		pattern = { "lua", "html", "javascript", "javascriptreact", "typescript", "typescriptreact", "svelte", "python", "json", "jsonc", "yaml" },
+		pattern = {
+			"lua",
+			"html",
+			"javascript",
+			"javascriptreact",
+			"typescript",
+			"typescriptreact",
+			"svelte",
+			"python",
+			"json",
+			"jsonc",
+			"yaml",
+		},
 		callback = function(args)
 			local bufnr = args.buf
 			local clients = vim.lsp.get_clients({ bufnr = bufnr })

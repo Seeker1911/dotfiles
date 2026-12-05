@@ -73,6 +73,7 @@ cp -R "$dotfiles_dir/agents/skills" "$HOME/.claude/skills"
 project_skill_bundles="
 svelte:$HOME/code/precision-rifle-simulator
 svelte:$HOME/code/loadDB/precision-rifle-ballistics
+trading:$HOME/code/trade
 "
 
 while IFS=: read -r bundle project; do

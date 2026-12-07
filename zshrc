@@ -126,6 +126,9 @@ export XDG_CONFIG_HOME="$HOME/.config"
 export EDITOR='nvim'
 export FZF_DEFAULT_COMMAND='rg --files --hidden --glob "!.git/*" --glob "!dist/*" --glob "!node_modules/*"'
 export FZF_DEFAULT_OPTS='--height 80% --border'
+export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
+_fzf_compgen_path() { fd --hidden --follow --exclude .git . "$1" }
+_fzf_compgen_dir()  { fd --type d --hidden --follow --exclude .git . "$1" }
 export PYENV_VIRTUALENV_VERBOSE_ACTIVATE=true
 export NVM_DIR="$HOME/.nvm"
 

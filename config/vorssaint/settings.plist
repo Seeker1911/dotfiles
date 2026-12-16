@@ -21,15 +21,45 @@
 		<key>appVolumesArePositions</key>
 		<true/>
 		<key>audioPriorityDeviceNames</key>
-		<dict/>
+		<dict>
+			<key>08-FF-44-03-15-08:input</key>
+			<string>Michael’s AirPods Max</string>
+			<key>08-FF-44-03-15-08:output</key>
+			<string>Michael’s AirPods Max</string>
+			<key>3DB48C04-43FE-48E1-9100-8BB100000003</key>
+			<string>Michaels iphone Microphone</string>
+			<key>4C2D720F-0000-0000-2718-010380502178</key>
+			<string>S34J55x</string>
+			<key>AppleUSBAudioEngine:Unknown Manufacturer:Logitech BRIO:1D063845:4</key>
+			<string>Logitech BRIO</string>
+			<key>BuiltInMicrophoneDevice</key>
+			<string>MacBook Pro Microphone</string>
+			<key>BuiltInSpeakerDevice</key>
+			<string>MacBook Pro Speakers</string>
+			<key>~:AMS2_Aggregate:0</key>
+			<string>blackhole audio input</string>
+			<key>~:AMS2_StackedOutput:0</key>
+			<string>Multi-Output Device</string>
+		</dict>
 		<key>audioPriorityInputEnabled</key>
 		<true/>
 		<key>audioPriorityInputUIDs</key>
-		<array/>
+		<array>
+			<string>08-FF-44-03-15-08:input</string>
+			<string>BuiltInMicrophoneDevice</string>
+			<string>AppleUSBAudioEngine:Unknown Manufacturer:Logitech BRIO:1D063845:4</string>
+			<string>3DB48C04-43FE-48E1-9100-8BB100000003</string>
+			<string>~:AMS2_Aggregate:0</string>
+		</array>
 		<key>audioPriorityOutputEnabled</key>
 		<true/>
 		<key>audioPriorityOutputUIDs</key>
-		<array/>
+		<array>
+			<string>08-FF-44-03-15-08:output</string>
+			<string>BuiltInSpeakerDevice</string>
+			<string>4C2D720F-0000-0000-2718-010380502178</string>
+			<string>~:AMS2_StackedOutput:0</string>
+		</array>
 		<key>autoCheckUpdates</key>
 		<true/>
 		<key>autoQuitDockApps</key>
@@ -216,9 +246,9 @@
 		<key>fanControlResume</key>
 		<false/>
 		<key>featureAvailable.appUpdates</key>
-		<false/>
+		<true/>
 		<key>featureAvailable.audioPriority</key>
-		<false/>
+		<true/>
 		<key>featureAvailable.autoQuit</key>
 		<true/>
 		<key>featureAvailable.bluetoothSleep</key>
@@ -358,7 +388,7 @@
 		<key>featureAvailable.smoothScroll</key>
 		<false/>
 		<key>featureAvailable.soundOutputSwitcher</key>
-		<false/>
+		<true/>
 		<key>featureAvailable.spacesOrder</key>
 		<true/>
 		<key>featureAvailable.superKey</key>
@@ -422,7 +452,7 @@
 		<key>keepAwakeAutomationRequireAll</key>
 		<false/>
 		<key>keepAwakeConnectedToPower</key>
-		<false/>
+		<true/>
 		<key>keepAwakeExternalDisplay</key>
 		<false/>
 		<key>keepAwakeIconTint</key>
@@ -644,13 +674,13 @@
 		<key>monitorAlertBatteryPercent</key>
 		<integer>15</integer>
 		<key>monitorAlertBatteryTemperature</key>
-		<false/>
+		<true/>
 		<key>monitorAlertBatteryTemperatureThreshold</key>
 		<integer>40</integer>
 		<key>monitorAlertCPU</key>
-		<false/>
+		<true/>
 		<key>monitorAlertCPUTemperature</key>
-		<false/>
+		<true/>
 		<key>monitorAlertCPUTemperatureThreshold</key>
 		<integer>90</integer>
 		<key>monitorAlertCPUThreshold</key>
@@ -658,11 +688,11 @@
 		<key>monitorAlertCooldownMinutes</key>
 		<integer>15</integer>
 		<key>monitorAlertDisk</key>
-		<false/>
+		<true/>
 		<key>monitorAlertDiskFreePercent</key>
 		<integer>10</integer>
 		<key>monitorAlertMemory</key>
-		<false/>
+		<true/>
 		<key>monitorDiskActivity</key>
 		<true/>
 		<key>monitorDiskProtection</key>
@@ -690,7 +720,7 @@
 		<key>monitorGraphScale</key>
 		<true/>
 		<key>monitorIntervalSeconds</key>
-		<integer>2</integer>
+		<integer>5</integer>
 		<key>monitorMemoryMetric</key>
 		<string>used</string>
 		<key>monitorNetAddresses</key>
@@ -866,9 +896,9 @@
 		<key>notchCoversMenus</key>
 		<true/>
 		<key>notchCustomHeight</key>
-		<real>266.2265625</real>
+		<real>330.375</real>
 		<key>notchCustomWidth</key>
-		<real>520.6953125</real>
+		<real>600</real>
 		<key>notchDismissNativeNotifications</key>
 		<false/>
 		<key>notchDisplay</key>
@@ -1477,7 +1507,7 @@
 		<key>screenshotWatermarkPresets</key>
 		<string>[]</string>
 		<key>screenshotWatermarkStyle</key>
-		<string>{"rotation":0,"anchor":"bottomTrailing","color":"white","size":0.3,"kind":"none","text":"","opacity":0.4}</string>
+		<string>{"size":0.3,"color":"white","rotation":0,"anchor":"bottomTrailing","opacity":0.4,"kind":"none","text":""}</string>
 		<key>scrollHorizontalEnabled</key>
 		<false/>
 		<key>scrollHorizontalModifier</key>
@@ -1543,7 +1573,7 @@
 		<key>snippetSoundName</key>
 		<string>Tink</string>
 		<key>soundOutputSwitcherEnabled</key>
-		<false/>
+		<true/>
 		<key>soundOutputSwitcherShortcut</key>
 		<string>control+option+command:1</string>
 		<key>spacesOrderEnabled</key>
@@ -1617,7 +1647,7 @@
 			<string>commandBarShortcut</string>
 		</array>
 		<key>temperatureUnit</key>
-		<string>celsius</string>
+		<string>fahrenheit</string>
 		<key>textSnippetsEnabled</key>
 		<false/>
 		<key>uninstallerCommandBarEnabled</key>

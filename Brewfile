@@ -387,8 +387,6 @@ cask "keycastr"
 cask "microsoft-edge"
 # Reverse proxy, secure introspectable tunnels to localhost
 cask "ngrok"
-# Local-first alternative to Logitech Options+ for HID++ devices
-cask "openlogi"
 # Android file transfer
 cask "openmtp"
 # Browse, manage, inspect containers and images
@@ -426,7 +424,6 @@ mas "Slack", id: 803453959
 mas "Supernote Partner", id: 1494992020
 mas "Tailscale", id: 1475387142
 mas "TestFlight", id: 899247664
-mas "ToothFairy", id: 1191449274
 mas "Widgy", id: 1524540481
 mas "Xcode", id: 497799835
 cargo "dedoc"

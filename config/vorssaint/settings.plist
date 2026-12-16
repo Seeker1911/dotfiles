@@ -114,7 +114,7 @@
 		<key>clipboardHistoryShortcutEnabled</key>
 		<true/>
 		<key>clipboardHistoryShowSourceAppIcons</key>
-		<false/>
+		<true/>
 		<key>colorPickerBareHex</key>
 		<false/>
 		<key>colorPickerFormat</key>
@@ -134,11 +134,11 @@
 		<key>commandBarDisabledSources</key>
 		<string></string>
 		<key>commandBarEmojiApprovedShortcut</key>
-		<string></string>
+		<string>control+command:49</string>
 		<key>commandBarEmojiShortcut</key>
 		<string>control+command:49</string>
 		<key>commandBarEmojiShortcutEnabled</key>
-		<false/>
+		<true/>
 		<key>commandBarEmojiSkinTone</key>
 		<string></string>
 		<key>commandBarEmojiTileSize</key>
@@ -152,9 +152,9 @@
 		<key>commandBarPositionOffset</key>
 		<string></string>
 		<key>commandBarShortcut</key>
-		<string>option:49</string>
+		<string>command:49</string>
 		<key>commandBarShortcutEnabled</key>
-		<false/>
+		<true/>
 		<key>ddcVolumeMaximum</key>
 		<integer>100</integer>
 		<key>ddcVolumeMinimum</key>
@@ -478,7 +478,7 @@
 		<key>linearScrollLines</key>
 		<integer>3</integer>
 		<key>liquidGlassEnabled</key>
-		<false/>
+		<true/>
 		<key>mediaGIFEnd</key>
 		<real>0.0</real>
 		<key>mediaGIFFPS</key>
@@ -866,13 +866,13 @@
 		<key>notchCoversMenus</key>
 		<true/>
 		<key>notchCustomHeight</key>
-		<real>480</real>
+		<real>266.2265625</real>
 		<key>notchCustomWidth</key>
-		<real>440</real>
+		<real>520.6953125</real>
 		<key>notchDismissNativeNotifications</key>
 		<false/>
 		<key>notchDisplay</key>
-		<string>automatic</string>
+		<string>all</string>
 		<key>notchDownloadsEnabled</key>
 		<true/>
 		<key>notchDragReveal</key>
@@ -924,7 +924,7 @@
 		<key>notchLevelBelow</key>
 		<false/>
 		<key>notchLiquidGlassEnabled</key>
-		<false/>
+		<true/>
 		<key>notchLiveEqualizer</key>
 		<false/>
 		<key>notchLockScreen</key>
@@ -995,15 +995,35 @@
 		<true/>
 		<key>notchQuickAccessLayout</key>
 		<data>
+		eyJidXR0b25zIjpbeyJhY3Rpb25JRCI6ImV4cGxvcmUiLCJpZCI6IjAwMDAw
+		MDAwLTAwMDAtNDAwMC04MDAwLTAwMDAwMDAwMDAwMSIsImxhYmVsIjoiIiwi
+		c2lkZSI6ImxlZnQifSx7ImFjdGlvbklEIjoidGltZXIiLCJpZCI6IjAwMDAw
+		MDAwLTAwMDAtNDAwMC04MDAwLTAwMDAwMDAwMDAwMiIsImxhYmVsIjoiIiwi
+		c2lkZSI6ImxlZnQifSx7ImFjdGlvbklEIjoic2V0dGluZ3MiLCJpZCI6IjAw
+		MDAwMDAwLTAwMDAtNDAwMC04MDAwLTAwMDAwMDAwMDAwMyIsImxhYmVsIjoi
+		Iiwic2lkZSI6InJpZ2h0In0seyJhY3Rpb25JRCI6ImNvbnRyb2xzIiwiaWQi
+		OiIwMDAwMDAwMC0wMDAwLTQwMDAtODAwMC0wMDAwMDAwMDAwMDQiLCJsYWJl
+		bCI6IiIsInNpZGUiOiJyaWdodCJ9LHsiYWN0aW9uSUQiOiJtdXNpYyIsImlk
+		IjoiMDAwMDAwMDAtMDAwMC00MDAwLTgwMDAtMDAwMDAwMDAwMDA1IiwibGFi
+		ZWwiOiIiLCJzaWRlIjoiYm90dG9tIn0seyJhY3Rpb25JRCI6ImNvbnRyb2wu
+		bWl4ZXIiLCJpZCI6IkJEMTQ2MDQzLUQ1NTctNDZDMi1CMEI5LUU1RTc0M0E5
+		MUYxMCIsImxhYmVsIjoiIiwic2lkZSI6ImJvdHRvbSJ9LHsiYWN0aW9uSUQi
+		OiJjb250cm9sLnNwZWVkVGVzdCIsImlkIjoiMkRBOUNDMjUtREYwRi00NUY4
+		LUFEOTctQzRFNzIxOTA3Q0FCIiwibGFiZWwiOiIiLCJzaWRlIjoiYm90dG9t
+		In0seyJhY3Rpb25JRCI6ImFnZW50cyIsImlkIjoiMUNERDVDOTktODMzOC00
+		RDM3LUJEQ0QtMTAyODhCQzkwNUMyIiwibGFiZWwiOiIiLCJzaWRlIjoibGVm
+		dCJ9LHsiYWN0aW9uSUQiOiJjbGlwYm9hcmQiLCJpZCI6IjFDMTNDNDM1LTAw
+		OEYtNEFDQi04ODY4LUNFOEZBRTlEMEIwNyIsImxhYmVsIjoiIiwic2lkZSI6
+		InJpZ2h0In1dLCJ2ZXJzaW9uIjoxfQ==
 		</data>
 		<key>notchQuickPanel</key>
 		<true/>
 		<key>notchRestingGlass</key>
-		<false/>
+		<true/>
 		<key>notchRestingGlassFrost</key>
 		<real>1</real>
 		<key>notchRestingGlassTint</key>
-		<real>0.34999999999999998</real>
+		<real>0.25</real>
 		<key>notchReturnHome</key>
 		<false/>
 		<key>notchScratchpad</key>
@@ -1021,9 +1041,9 @@
 		<key>notchShowPlayingMusic</key>
 		<true/>
 		<key>notchSilhouette</key>
-		<string>capsule</string>
+		<string>notch</string>
 		<key>notchSize</key>
-		<string>spacious</string>
+		<string>custom</string>
 		<key>notchTimerEnabled</key>
 		<true/>
 		<key>notchTimerMinutes</key>
@@ -1251,6 +1271,30 @@
 		<true/>
 		<key>radialMenuMouseButton</key>
 		<string>off</string>
+		<key>radialMenuProfiles</key>
+		<data>
+		W3siY29sb3IiOiJncmVlbiIsInByZXNldCI6ImdlbmVyYWwiLCJ0cmFja3Bh
+		ZFRhcCI6ZmFsc2UsIm5hbWUiOiIiLCJzaG9ydGN1dCI6ImNvbnRyb2wrb3B0
+		aW9uK2NvbW1hbmQ6NDkiLCJtb3VzZUJ1dHRvbiI6Im9mZiIsImlkIjoiNTM3
+		QTIzMjAtRTlEMy00MDYwLUE4NjgtNTk2NjcwQ0FGMTkwIiwiaXRlbXMiOlt7
+		Im5hbWUiOiIiLCJraW5kIjoibWVkaWEiLCJwYXlsb2FkIjoicGxheVBhdXNl
+		IiwiY2hpbGRyZW4iOltdLCJzeW1ib2xOYW1lIjoiIiwiaWQiOiJFREVEQ0ZG
+		Mi1CRkNBLTQwRUEtOTEzQy0zMjgxQkVEMTUzREEifSx7Im5hbWUiOiIiLCJr
+		aW5kIjoidG9vbCIsInBheWxvYWQiOiJxdWlja0xhdW5jaGVyIiwiY2hpbGRy
+		ZW4iOltdLCJzeW1ib2xOYW1lIjoiIiwiaWQiOiI5RDcwNTlERS1GNTA4LTQ0
+		OUMtQkRFNC1CRTUyNTlCRkZDNkUifSx7Im5hbWUiOiIiLCJraW5kIjoidG9v
+		bCIsInBheWxvYWQiOiJzY3JlZW5zaG90IiwiY2hpbGRyZW4iOltdLCJzeW1i
+		b2xOYW1lIjoiIiwiaWQiOiJGRTlENzZEMi01NDYyLTRGNUMtOTk2NC1GNzg5
+		NDdDNTgwRjAifSx7Im5hbWUiOiIiLCJraW5kIjoiZmlsZSIsInBheWxvYWQi
+		OiJ+XC9Eb3dubG9hZHMiLCJjaGlsZHJlbiI6W10sInN5bWJvbE5hbWUiOiIi
+		LCJpZCI6IjAzRTE4MzVFLUEwRjMtNDNCRS1BMjJELTBCQjg0M0FBMjcyMiJ9
+		LHsibmFtZSI6IiIsImtpbmQiOiJ0b29sIiwicGF5bG9hZCI6ImNvbG9yUGlj
+		a2VyIiwiY2hpbGRyZW4iOltdLCJzeW1ib2xOYW1lIjoiIiwiaWQiOiJDMDk3
+		NTEyMC1EQUEzLTRCOTktQTdFMi03REI0NEJBNEEyOUQifSx7Im5hbWUiOiIi
+		LCJraW5kIjoibWVkaWEiLCJwYXlsb2FkIjoibm93UGxheWluZyIsImNoaWxk
+		cmVuIjpbXSwic3ltYm9sTmFtZSI6IiIsImlkIjoiMjlDNEI0MDAtMzNGOS00
+		QUM3LUI2QzEtODQ5Mjg2QTIwRDJGIn1dfV0=
+		</data>
 		<key>radialMenuShortcut</key>
 		<string>control+option+command:49</string>
 		<key>recentCapturesShortcut</key>
@@ -1433,7 +1477,7 @@
 		<key>screenshotWatermarkPresets</key>
 		<string>[]</string>
 		<key>screenshotWatermarkStyle</key>
-		<string>{"rotation":0,"size":0.3,"anchor":"bottomTrailing","opacity":0.4,"color":"white","kind":"none","text":""}</string>
+		<string>{"rotation":0,"anchor":"bottomTrailing","color":"white","size":0.3,"kind":"none","text":"","opacity":0.4}</string>
 		<key>scrollHorizontalEnabled</key>
 		<false/>
 		<key>scrollHorizontalModifier</key>
@@ -1531,9 +1575,9 @@
 		<key>switcherEnabled</key>
 		<true/>
 		<key>switcherIconRowMode</key>
-		<false/>
+		<true/>
 		<key>switcherIgnoreHoverSelection</key>
-		<false/>
+		<true/>
 		<key>switcherInstantSelection</key>
 		<false/>
 		<key>switcherMaxColumns</key>
@@ -1568,6 +1612,10 @@
 		<string>command:50</string>
 		<key>switcherWindowlessApps</key>
 		<string>finder</string>
+		<key>systemShortcutTakeOverKeys</key>
+		<array>
+			<string>commandBarShortcut</string>
+		</array>
 		<key>temperatureUnit</key>
 		<string>celsius</string>
 		<key>textSnippetsEnabled</key>
@@ -1575,7 +1623,7 @@
 		<key>uninstallerCommandBarEnabled</key>
 		<false/>
 		<key>uninstallerWatchesTrash</key>
-		<false/>
+		<true/>
 		<key>updateHighlightsSeenVersion</key>
 		<string>3.4.0</string>
 		<key>urlCleanerCustomParameters</key>

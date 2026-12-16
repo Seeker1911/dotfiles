@@ -52,6 +52,9 @@ ln -sfn "$dotfiles_dir/ghostty" "$ghost_dir"
 mkdir -p "$config_dir/ruff"
 ln -sf "$dotfiles_dir/config/ruff/pyproject.toml" "$config_dir/ruff/pyproject.toml"
 
+mkdir -p "$config_dir/vorssaint"
+ln -sf "$dotfiles_dir/config/vorssaint/settings.plist" "$config_dir/vorssaint/settings.plist"
+
 # Link opencode AGENTS.md
 ln -sf "$dotfiles_dir/agents/AGENTS.md" "$config_dir/opencode/AGENTS.md"
 

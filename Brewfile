@@ -358,8 +358,6 @@ cask "arc"
 cask "brave-browser"
 # Open source IDE for exploring and testing APIs
 cask "bruno"
-# Utility that prevents the system from going to sleep
-cask "caffeine"
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # Ghostty-based terminal with vertical tabs and notifications for AI coding agents
@@ -383,12 +381,8 @@ cask "ghostty"
 cask "google-chrome"
 # Client for the Google Drive storage service
 cask "google-drive"
-# Tool to prevent the system from going into sleep mode
-cask "keepingyouawake"
 # Open-source keystroke visualiser
 cask "keycastr"
-# Clipboard manager
-cask "maccy"
 # Multi-platform web browser
 cask "microsoft-edge"
 # Reverse proxy, secure introspectable tunnels to localhost
@@ -399,12 +393,12 @@ cask "openlogi"
 cask "openmtp"
 # Browse, manage, inspect containers and images
 cask "podman-desktop"
-# Move and resize windows using keyboard shortcuts or snap areas
-cask "rectangle"
 # Zero trust network access platform
 cask "twingate"
 # Open-source code editor
 cask "visual-studio-code"
+# Menu bar toolkit with keep-awake, system monitor and volume mixer
+cask "vorssaint"
 # Rust-based terminal
 cask "warp"
 mas "1Password for Safari", id: 1569813296
@@ -416,10 +410,8 @@ mas "Data Jar", id: 1453273600
 mas "Developer", id: 640199958
 mas "Fantastical", id: 975937182
 mas "Jayson", id: 1468691718
-mas "Jolt of Caffeine", id: 1437130425
 mas "Keynote", id: 409183694
 mas "MacDroid", id: 1476545828
-mas "Magnet", id: 441258766
 mas "MDClock", id: 1536358464
 mas "MKPlayer", id: 1335612105
 mas "Notion Web Clipper", id: 1559269364

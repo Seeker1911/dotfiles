@@ -121,6 +121,7 @@ alias posting-dev='posting --collection ~/posting/discovery-backend/collection -
 alias posting-prod='posting --collection ~/posting/discovery-backend/collection --env ~/posting/discovery-backend/posting.env --env ~/posting/discovery-backend/prod.env'
 alias posting-notifications='posting --collection ~/posting/notifications/collection --env ~/posting/notifications/posting.env'
 alias blacklight='open "$(ssh cyberdeck blacklight-url | tail -1)"'
+alias vkeys="$HOME/dotfiles/bin/vorssaint-shortcuts.py"
 
 export XDG_CONFIG_HOME="$HOME/.config"
 export EDITOR='nvim'

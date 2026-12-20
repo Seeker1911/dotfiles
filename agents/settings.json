@@ -50,7 +50,8 @@
     "stripe@claude-plugins-official": false,
     "typescript-lsp@claude-plugins-official": true,
     "northflank@northflank": false,
-    "peek-jira@peek-claude-marketplace": true
+    "peek-jira@peek-claude-marketplace": true,
+    "zlib@zlib-plugin-cc": true
   },
   "extraKnownMarketplaces": {
     "northflank": {
@@ -59,6 +60,12 @@
         "repo": "northflank/skills"
       },
       "autoUpdate": true
+    },
+    "zlib-plugin-cc": {
+      "source": {
+        "source": "github",
+        "repo": "heartleo/zlib"
+      }
     }
   },
   "effortLevel": "high",

@@ -4,7 +4,9 @@ tap "browsh-org/browsh"
 tap "buo/cask-upgrade"
 tap "dlvhdr/formulae"
 tap "github/gh"
+tap "heartleo/tap"
 tap "jansmrcka/tap"
+tap "kopecmaciej/vi-mongo"
 tap "manaflow-ai/cmux"
 tap "modem-dev/tap"
 tap "oven-sh/bun"
@@ -102,8 +104,6 @@ brew "fortune"
 brew "fzf"
 # GNU compiler collection
 brew "gcc"
-# New file format for still image compression
-brew "jpeg-xl"
 # GitHub command-line tool
 brew "gh"
 # Multi-platform software reverse engineering framework
@@ -164,6 +164,8 @@ brew "imagemagick"
 brew "jadx"
 # Load testing and performance measurement application
 brew "jmeter"
+# New file format for still image compression
+brew "jpeg-xl"
 # Lightweight and flexible command-line JSON processor
 brew "jq"
 # Handy way to save and run project-specific commands
@@ -264,6 +266,8 @@ brew "postgresql@14"
 brew "postgresql@15"
 # Object-relational database system
 brew "postgresql@16"
+# Convert bitmaps to vector graphics
+brew "potrace"
 # Modern replacement for ps written in Rust
 brew "procs"
 # Monitor data's progress through a pipe
@@ -348,8 +352,12 @@ brew "zbar"
 brew "zlib"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
+# A CLI for Z-Library
+brew "heartleo/tap/zlib-cli", trusted: true
 # Terminal-native review interface for Git changes
 brew "jansmrcka/tap/differ", trusted: true
+# Terminal User Interface for MongoDB
+brew "kopecmaciej/vi-mongo/vi-mongo", trusted: true
 # Command-line tools for building and debugging Android apps
 cask "android-commandlinetools"
 # Chromium based browser
@@ -358,6 +366,8 @@ cask "arc"
 cask "brave-browser"
 # Open source IDE for exploring and testing APIs
 cask "bruno"
+# E-books management software
+cask "calibre"
 # Anthropic's official Claude AI desktop app
 cask "claude"
 # Ghostty-based terminal with vertical tabs and notifications for AI coding agents
@@ -368,12 +378,19 @@ cask "emacs-app"
 cask "figma"
 # Web browser
 cask "firefox"
+# Monospaced typeface with programming ligatures for terminals and editors
 cask "font-cascadia-code"
+# Monospaced coding typeface with ligatures for programming operators
 cask "font-fira-code"
+# Fira Code patched with Nerd Fonts developer icons
 cask "font-fira-code-nerd-font"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Monospaced coding face with a tall lowercase and programming ligatures
 cask "font-jetbrains-mono"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Monospaced Adobe typeface designed for coding
 cask "font-source-code-pro"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
@@ -383,6 +400,8 @@ cask "google-chrome"
 cask "google-drive"
 # Open-source keystroke visualiser
 cask "keycastr"
+# App providing offline access to Wikipedia and many other web sites
+cask "kiwix"
 # Multi-platform web browser
 cask "microsoft-edge"
 # Reverse proxy, secure introspectable tunnels to localhost
@@ -391,6 +410,8 @@ cask "ngrok"
 cask "openmtp"
 # Browse, manage, inspect containers and images
 cask "podman-desktop"
+# Menu bar manager
+cask "thaw"
 # Zero trust network access platform
 cask "twingate"
 # Open-source code editor
@@ -401,25 +422,21 @@ cask "vorssaint"
 cask "warp"
 mas "1Password for Safari", id: 1569813296
 mas "Bear", id: 0
-mas "Codye", id: 1516894961
 mas "Controlly", id: 1548544614
-mas "Copilot", id: 1447330651
 mas "Data Jar", id: 1453273600
 mas "Developer", id: 640199958
 mas "Fantastical", id: 975937182
+mas "Flighty", id: 1358823008
 mas "Jayson", id: 1468691718
 mas "Keynote", id: 409183694
-mas "MacDroid", id: 1476545828
 mas "MDClock", id: 1536358464
 mas "MKPlayer", id: 1335612105
 mas "Notion Web Clipper", id: 1559269364
 mas "Numbers", id: 361304891
 mas "Okta Verify", id: 490179405
 mas "Pages", id: 361309726
-mas "Private LLM", id: 6448106860
 mas "Prompt", id: 1594420480
 mas "Reeder", id: 1529448980
-mas "Sequel Ace", id: 1518036000
 mas "Slack", id: 803453959
 mas "Supernote Partner", id: 1494992020
 mas "Tailscale", id: 1475387142

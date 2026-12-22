@@ -67,12 +67,6 @@ ln -sf "$dotfiles_dir/agents/CLAUDE.md" "$HOME/.claude/CLAUDE.md"
 
 bash "$dotfiles_dir/agents/link-shared.sh" || exit 1
 
-# Link commands directory to ~/.claude/commands
-if [[ -e "$HOME/.claude/commands" || -L "$HOME/.claude/commands" ]]; then
-	mv "$HOME/.claude/commands" "$backup_dir/" 2>/dev/null
-fi
-ln -sfn "$dotfiles_dir/agents/commands" "$HOME/.claude/commands"
-
 # Link hooks directory to ~/.claude/hooks
 if [[ -e "$HOME/.claude/hooks" || -L "$HOME/.claude/hooks" ]]; then
 	mv "$HOME/.claude/hooks" "$backup_dir/" 2>/dev/null

@@ -21,6 +21,9 @@ The user has seen only his messages and yours. He has not seen tool output or yo
 4. **Confirm Alignment**: Ensure we agree on the approach before writing code
 5. **Then Implement**: Only write code after we've aligned on the plan
 
+## Repository instructions
+Read CLAUDE.local.md in the repository root when present. Follow it over conflicting repository guidance in CLAUDE.md or AGENTS.md.
+
 ## Core Behaviors
 - Prefer functional programming paradigms over verbose and complex code, ternaries are better than if conditions.
 - Determine if code exists (or closely exists and can be modified ) that already does something you need to do

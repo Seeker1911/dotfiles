@@ -1,4 +1,5 @@
 ---
+name: pitch
 description: Write a pitch meeting document based on outcomes from feature planning with user
 compatibility: All
 user-invocable: true

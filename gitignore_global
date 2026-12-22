@@ -74,3 +74,5 @@ Thumbs.db
 .ruff_cache/
 
 **/.claude/settings.local.json
+
+.agents/

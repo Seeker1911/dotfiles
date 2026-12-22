@@ -1,4 +1,5 @@
 ---
+name: audit
 description: Audit configuration
 compatibility: All
 user-invocable: true

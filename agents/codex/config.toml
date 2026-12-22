@@ -14,3 +14,7 @@ screen_reader_detection_done = true
 
 [features]
 hooks = true
+
+[[skills.config]]
+path = "/Users/michaelmead/.agents/skills/aws-emulator/SKILL.md"
+enabled = false

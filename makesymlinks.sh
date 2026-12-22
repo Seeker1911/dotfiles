@@ -48,6 +48,16 @@ fi
 # Link entire ghostty directory
 ln -sfn "$dotfiles_dir/ghostty" "$ghost_dir"
 
+herdr_config="$config_dir/herdr/config.toml"
+mkdir -p "$config_dir/herdr" || exit 1
+if [[ ! "$herdr_config" -ef "$dotfiles_dir/config/herdr/config.toml" ]]; then
+	if [[ -e "$herdr_config" || -L "$herdr_config" ]]; then
+		herdr_backup=$(mktemp -d "$backup_dir/herdr.XXXXXXXX") || exit 1
+		mv "$herdr_config" "$herdr_backup/" || exit 1
+	fi
+	ln -s "$dotfiles_dir/config/herdr/config.toml" "$herdr_config" || exit 1
+fi
+
 # Link ruff config directory
 mkdir -p "$config_dir/ruff"
 ln -sf "$dotfiles_dir/config/ruff/pyproject.toml" "$config_dir/ruff/pyproject.toml"

@@ -1,0 +1,36 @@
+onboarding = false
+[theme]
+name = "gruvbox"
+auto_switch = false
+
+[ui]
+show_agent_labels_on_pane_borders = true
+
+[keys]
+next_workspace = "prefix+."
+previous_workspace = "prefix+,"
+previous_agent = "prefix+["
+next_agent = "prefix+]"
+last_pane = "prefix+a"
+clear_pane = "prefix+u"
+open_worktree = "prefix+t"
+move_tab_previous = "prefix+left"
+move_tab_next = "prefix+right"
+switch_workspace = "prefix+shift+1..9"
+focus_agent = "prefix+alt+1..9"
+resize_pane_left = "prefix+ctrl+h"
+resize_pane_down = "prefix+ctrl+j"
+resize_pane_up = "prefix+ctrl+k"
+resize_pane_right = "prefix+ctrl+l"
+
+[[keys.command]]
+key = "prefix+space"
+type = "plugin_action"
+command = "trustxai.switchboard.open"
+description = "Open Switchboard"
+
+[[keys.command]]
+key = "prefix+shift+l"
+type = "plugin_action"
+command = "trustxai.switchlamp.toggle"
+description = "Toggle Switchlamp"
